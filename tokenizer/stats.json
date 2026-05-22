@@ -1,0 +1,55 @@
+{
+  "corpus_file": "datos/corpus_clean.txt",
+  "corpus_gb": 4.506190186366439,
+  "vocab_size": 64000,
+  "min_frequency": 2,
+  "special_tokens": [
+    "<pad>",
+    "<unk>",
+    "<bos>",
+    "<eos>",
+    "<sep>",
+    "<fim_prefix>",
+    "<fim_middle>",
+    "<fim_suffix>",
+    "<fim_pad>",
+    "<code>",
+    "</code>"
+  ],
+  "pre_tokenizer": "ByteLevel",
+  "training_seconds": 143.40011143684387,
+  "training_hours": 0.03983336428801219,
+  "avg_chars_per_token_test": 2.8867924528301887,
+  "test_cases": [
+    {
+      "input": "El analisis financiero requiere comprender los flujos de capital.",
+      "tokens": 12,
+      "chars_per_token": 5.416666666666667,
+      "decoded_match": true
+    },
+    {
+      "input": "def fibonacci(n): return n if n < 2 else fibonacci(n-1) + fibonacci(n-2)",
+      "tokens": 33,
+      "chars_per_token": 2.1818181818181817,
+      "decoded_match": true
+    },
+    {
+      "input": "The integral of x squared from 0 to 1 equals 1/3.",
+      "tokens": 16,
+      "chars_per_token": 3.0625,
+      "decoded_match": true
+    },
+    {
+      "input": "La derivada parcial de f respecto a x se denota como ∂f/∂x.",
+      "tokens": 21,
+      "chars_per_token": 2.8095238095238093,
+      "decoded_match": true
+    },
+    {
+      "input": "import torch; model = torch.nn.Linear(128, 256); y = model(x)",
+      "tokens": 24,
+      "chars_per_token": 2.5416666666666665,
+      "decoded_match": true
+    }
+  ]
+}

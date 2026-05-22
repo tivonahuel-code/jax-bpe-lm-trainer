@@ -1,0 +1,88 @@
+# ============================================================================
+# .gitignore
+# ============================================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Virtual envs ---
+venv/
+env/
+ENV/
+.venv/
+.env
+
+# --- Editores e IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# --- JAX / Flax caches ---
+.xla_cache/
+.jax_cache/
+__jax_cache__/
+
+# --- Mypy / pytest ---
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Logs y outputs de training (no incluir, son grandes) ---
+logs/
+*.log
+
+# --- Checkpoints (cada uno pesa ~170 MB, no incluir) ---
+checkpoints/
+checkpoints_local/
+checkpoints_local_*/
+*.pkl
+
+# --- Evidence directories (logs JSON de training individual) ---
+evidence/
+
+# --- Corpus crudo (gigabytes, no se distribuye) ---
+datos/
+corpus/
+*.npy
+*.txt.gz
+
+# Excepción: si en `tokenizer/` hubiera un stats.json u otro txt minimal:
+!tokenizer/*.json
+
+# --- Reportes generados localmente (no incluir, los regenera el script) ---
+RESULTADOS.txt
+EVIDENCE_REPORT_local_*.md
+training_local_*.log
+training_*.log
+
+# --- Notebooks (opcional) ---
+.ipynb_checkpoints/
+
+# --- Sistema operativo ---
+.directory
+.fuse_hidden*

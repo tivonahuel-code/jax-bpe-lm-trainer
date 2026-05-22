@@ -1,0 +1,27 @@
+# JAX/Flax Language Model Training Pipeline - dependencies
+
+# --- Core JAX/Flax ---
+jax>=0.9.0,<0.11.0
+jaxlib>=0.9.0,<0.11.0
+flax>=0.12.0,<0.13.0
+optax>=0.2.5,<0.3.0
+
+# --- Tokenización ---
+tokenizers>=0.15.0          # HuggingFace tokenizers (Rust backend)
+
+# --- Serialización ---
+msgpack>=1.0.0
+numpy>=2.0.0,<3.0.0
+
+# --- Sistema (opcional pero recomendado) ---
+psutil>=5.9.0               # Para tracking de RAM en evidence_tracker
+
+# --- Testing (dev) ---
+pytest>=8.0.0
+pytest-xdist>=3.0.0         # paralelismo de tests
+
+# --- Notas ---
+# Python >= 3.11 recomendado (probado en 3.13).
+# GPU: instalar jaxlib con soporte CUDA:
+#   pip install --upgrade "jax[cuda12]" -f https://storage.googleapis.com/jax-releases/jax_cuda_releases.html
+# TPU: jaxlib se provisiona via TPU VM.
