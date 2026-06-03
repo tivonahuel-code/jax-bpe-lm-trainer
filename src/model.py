@@ -11,7 +11,7 @@ Arquitectura:
 
 Hiperparametros via Config dataclass.
 """
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 import jax
 import jax.numpy as jnp
@@ -147,7 +147,7 @@ class TransformerLM(nn.Module):
     Forward:
         ids -> embedding -> [N blocks] -> norm -> logits via embedding.T
     """
-    config: ModelConfig = ModelConfig()
+    config: ModelConfig = field(default_factory=ModelConfig)
 
     def setup(self):
         self.embedding = nn.Embed(self.config.vocab_size, self.config.d_model)
